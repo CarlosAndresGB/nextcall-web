@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NextCall - Login</title>
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <nav class="orange darken-3" role="navigation">
+    <div class="nav-wrapper container">
+      <a href="index.html" class="brand-logo logo-texto">
+        <i class="material-icons left">headset_mic</i>NextCall
+      </a>
+      <a href="#" data-target="menu-movil" class="sidenav-trigger"><i class="material-icons">menu</i></a>
+      <ul class="right hide-on-med-and-down">
+        <li><a href="index.html"><i class="material-icons left">home</i>Inicio</a></li>
+        <li><a href="registro.html"><i class="material-icons left">person_add</i>Registro</a></li>
+        <li><a href="informacion.html"><i class="material-icons left">dashboard</i>Información</a></li>
+        <li class="active"><a href="login.html"><i class="material-icons left">login</i>Ingresar</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <ul id="menu-movil" class="sidenav">
+    <li><a href="index.html"><i class="material-icons">home</i>Inicio</a></li>
+    <li><div class="divider"></div></li>
+    <li><a href="registro.html"><i class="material-icons">person_add</i>Registro</a></li>
+    <li><a href="informacion.html"><i class="material-icons">dashboard</i>Información</a></li>
+    <li><a href="login.html"><i class="material-icons">login</i>Ingresar</a></li>
+  </ul>
+
+  <main>
+    <div class="contenedor-botones">
+      <br>
+      <i class="material-icons large orange-text text-darken-3">account_circle</i>
+      <h4 class="titulos-seccion">Iniciar sesión</h4>
+      <p class="grey-text">Ingrese con sus credenciales</p>
+      <br>
+
+      <!-- Alerta de error si las credenciales fallan -->
+      
+          <div class="card-panel red lighten-4 red-text text-darken-4 center-align" style="padding: 10px; margin-bottom: 20px;">
+              <% if (error.equals("1")) { %>
+                  Cédula o contraseña incorrectas. Por favor, intente de nuevo.
+              <% } else { %>
+                  Ocurrió un error en la base de datos. Intente más tarde.
+              <% } %>
+          </div>
+      
+
+      <div class="card">
+        <div class="card-content">
+          <!-- Modificado: action apunta a LoginServlet y método post -->
+          <form action="LoginServlet" method="post">
+
+            <div class="input-field">
+              <i class="material-icons prefix">badge</i>
+              <!-- name="cc" tal como lo tenías -->
+              <input id="cc" name="cc" type="text" class="validate" required>
+              <label for="cc">Número de C.C.</label>
+            </div>
+
+            <div class="input-field">
+              <i class="material-icons prefix">lock</i>
+              <!-- name="clave" tal como lo tenías -->
+              <input id="clave" name="clave" type="password" class="validate" required>
+              <label for="clave">Contraseña</label>
+            </div>
+
+            <div class="row">
+              <div class="col s6 left-align">
+                <label>
+                  <input type="checkbox" class="filled-in" id="recordar">
+                  <span>Recordarme</span>
+                </label>
+              </div>
+              <div class="col s6 right-align">
+                <a href="#" class="orange-text text-darken-3">¿Olvidó la contraseña?</a>
+              </div>
+            </div>
+
+            <br>
+
+            <div class="row">
+              <div class="col s12">
+                <button type="submit" class="btn btn-next-call waves-effect waves-light btn-block" style="width:100%;">
+                  <i class="material-icons left">login</i>Ingresar
+                </button>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col s12">
+                <a href="registro.jsp" class="btn grey darken-3 waves-effect waves-light" style="width:100%;">
+                  <i class="material-icons left">person_add</i>Crear cuenta nueva
+                </a>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col s6">
+                <a href="#" class="btn-flat waves-effect waves-orange" style="width:100%;">
+                  <i class="material-icons left">vpn_key</i>Acceso
+                </a>
+              </div>
+              <div class="col s6">
+                <a href="informacion.jsp" class="btn-flat waves-effect waves-orange" style="width:100%;">
+                  <i class="material-icons left">insert_chart</i>Reportes
+                </a>
+              </div>
+            </div>
+
+          </form>
+        </div>
+      </div>
+
+      <p class="grey-text">
+        ¿No tiene una cuenta? <a href="registro.jsp" class="orange-text text-darken-3">Regístrese aquí</a>
+      </p>
+
+    </div>
+  </main>
+
+  <footer class="page-footer">
+    <div class="container">
+      <div class="row">
+        <div class="col s12 m3">
+          <h5 class="white-text">Contacto</h5>
+          <ul>
+            <li><i class="material-icons tiny">email</i> soporte@nextcall.com</li>
+            <li><i class="material-icons tiny">phone</i> +57 300 000 0000</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-copyright orange darken-4">
+  <div class="container">
+    © 2026 NextCall — Desarrollado por <strong>Carlos Andrés Gaitán Benítez</strong> | Aprendiz SENA (ADSO)
+  </div>
+</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      M.Sidenav.init(document.querySelectorAll('.sidenav'));
+    });
+  </script>
+</body>
+</html>

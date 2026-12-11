@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NextCall - Registro de personal</title>
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <nav class="orange darken-3" role="navigation">
+    <div class="nav-wrapper container">
+      <a href="index.html" class="brand-logo logo-texto">
+        <i class="material-icons left">headset_mic</i>NextCall
+      </a>
+      <a href="#" data-target="menu-movil" class="sidenav-trigger"><i class="material-icons">menu</i></a>
+      <ul class="right hide-on-med-and-down">
+        <li><a href="index.html"><i class="material-icons left">home</i>Inicio</a></li>
+        <li class="active"><a href="registro.html"><i class="material-icons left">person_add</i>Registro</a></li>
+        <li><a href="informacion.html"><i class="material-icons left">dashboard</i>Informaci�n</a></li>
+        <li><a href="login.html"><i class="material-icons left">login</i>Ingresar</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <ul id="menu-movil" class="sidenav">
+    <li><a href="index.html"><i class="material-icons">home</i>Inicio</a></li>
+    <li><div class="divider"></div></li>
+    <li><a href="registro.html"><i class="material-icons">person_add</i>Registro</a></li>
+    <li><a href="informacion.html"><i class="material-icons">dashboard</i>Informaci�n</a></li>
+    <li><a href="login.html"><i class="material-icons">login</i>Ingresar</a></li>
+  </ul>
+
+  <main>
+    <div class="form-contenedor">
+      <h3 class="titulos-seccion center-align">Registro de personal</h3>
+      <p class="grey-text center-align">Cree su cuenta �nica para acceder a NextCall</p>
+      <br>
+
+      <div class="card">
+        <div class="card-content">
+          <form action="#" onsubmit="event.preventDefault(); M.toast({html: 'Registro simulado en modo demostración'});">
+
+            <div class="row">
+              <div class="input-field col s12 m6">
+                <i class="material-icons prefix">badge</i>
+                <input id="cedula" name="cedula" type="text" class="validate" required>
+                <label for="cedula">N�mero de C.C.</label>
+              </div>
+              <div class="input-field col s12 m6">
+                <i class="material-icons prefix">person</i>
+                <input id="nombres" name="nombres" type="text" class="validate" required>
+                <label for="nombres">Nombres</label>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="input-field col s12 m6">
+                <i class="material-icons prefix">person_outline</i>
+                <input id="apellidos" name="apellidos" type="text" class="validate" required>
+                <label for="apellidos">Apellidos</label>
+              </div>
+              <div class="input-field col s12 m6">
+                <i class="material-icons prefix">email</i>
+                <input id="email" name="email" type="email" class="validate" required>
+                <label for="email">Correo electr�nico</label>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="input-field col s12 m6">
+                <i class="material-icons prefix">phone</i>
+                <input id="telefono" name="telefono" type="tel" class="validate">
+                <label for="telefono">Tel�fono</label>
+              </div>
+              <div class="input-field col s12 m6">
+                <i class="material-icons prefix">work</i>
+                <select id="rol" name="rol">
+                  <option value="" disabled selected>Seleccione un rol</option>
+                  <option value="agente">Agente de llamadas</option>
+                  <option value="supervisor">Supervisor</option>
+                  <option value="administrador">Administrador</option>
+                </select>
+                <label for="rol">Rol</label>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="input-field col s12 m6">
+                <i class="material-icons prefix">lock</i>
+                <input id="password" name="password" type="password" class="validate" required>
+                <label for="password">Contrase�a</label>
+              </div>
+              <div class="input-field col s12 m6">
+                <i class="material-icons prefix">lock_outline</i>
+                <input id="password2" name="password2" type="password" class="validate" required>
+                <label for="password2">Confirmar contrase�a</label>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col s12">
+                <label>
+                  <input type="checkbox" class="filled-in" id="terminos" required>
+                  <span>Acepto los t�rminos y condiciones</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col s12 center-align">
+                <button type="submit" class="btn btn-next-call waves-effect waves-light">
+                  <i class="material-icons left">how_to_reg</i>Registrar
+                </button>
+                <button type="reset" class="btn-flat waves-effect waves-orange">
+                  <i class="material-icons left">clear</i>Limpiar
+                </button>
+              </div>
+            </div>
+
+          </form>
+        </div>
+      </div>
+
+      <p class="center-align grey-text">
+        �Ya tiene una cuenta? <a href="login.jsp" class="orange-text text-darken-3">Inicie sesi�n aqu�</a>
+      </p>
+    </div>
+  </main>
+
+  <footer class="page-footer">
+    <div class="container">
+      <div class="row">
+        <div class="col s12 m3">
+          <h5 class="white-text">Contacto</h5>
+          <ul>
+            <li><i class="material-icons tiny">email</i> soporte@nextcall.com</li>
+            <li><i class="material-icons tiny">phone</i> +57 300 000 0000</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-copyright orange darken-4">
+  <div class="container">
+    © 2026 NextCall — Desarrollado por <strong>Carlos Andrés Gaitán Benítez</strong> | Aprendiz SENA (ADSO)
+  </div>
+</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      M.Sidenav.init(document.querySelectorAll('.sidenav'));
+      M.FormSelect.init(document.querySelectorAll('select'));
+    });
+  </script>
+</body>
+</html>

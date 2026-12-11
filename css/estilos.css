@@ -1,0 +1,119 @@
+/* ============================================
+   Next Call - Estilos personalizados
+   ============================================
+   APRENDIENDO: aquí guardo los estilos que no trae Materialize por sí solo.
+   Las variables --color-... se declaran en :root y se usan con var(--color-...)
+   así no repito el mismo código hexadecimal en cada regla.
+   ============================================ */
+
+:root {
+  --color-primario: #ef6c00;
+  --color-secundario: #ff8f00;
+  --color-oscuro: #263238;
+}
+
+/* APRENDIENDO: body en flex con flex-direction column empuja el footer hasta abajo aunque el contenido sea corto. min-height: 100vh ocupa toda la altura de la ventana */
+body {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  background-color: #f5f5f5;
+}
+
+/* APRENDIENDO: flex: 1 0 auto en main hace que el contenido crezca y empuje el footer hacia el final de la página */
+main {
+  flex: 1 0 auto;
+}
+
+/* --- Encabezado --- */
+/* APRENDIENDO: .logo-texto solo da negrita y espaciado al nombre del sitio. font-weight 700 = muy negrita, letter-spacing separa las letras */
+.logo-texto {
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* APRENDIENDO: selector compuesto .sidenav .logo-texto = solo el logo DENTRO del menú lateral. Así el logo del nav superior no toma este color */
+.sidenav .logo-texto {
+  color: var(--color-primario);
+}
+
+/* --- Banner principal --- */
+/* APRENDIENDO: linear-gradient(135deg, ...) crea un degradado en diagonal. Aquí va del oscuro al naranja, que son los colores de la marca */
+.banner-next-call {
+  background: linear-gradient(135deg, var(--color-oscuro) 0%, var(--color-primario) 100%);
+  color: #fff;
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.banner-next-call h1 {
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.banner-next-call p {
+  font-size: 1.3rem;
+  opacity: 0.9;
+}
+
+/* --- Tarjetas --- */
+/* APRENDIENDO: .titulos-seccion unifica el estilo de todos los títulos de sección (h3 y h4) con el color de la marca */
+.titulos-seccion {
+  color: var(--color-primario);
+  font-weight: 600;
+}
+
+/* APRENDIENDO: selector descendiente = aplica a CUALQUIER card-title dentro de una card. Así no repito la clase en cada tarjeta */
+.card .card-title {
+  font-weight: 600;
+}
+
+/* --- Imágenes de la galería --- */
+/* APRENDIENDO: object-fit: cover recorta la imagen para que llene el espacio sin deformarse. Sin esto, las imágenes se estirarían si tienen proporciones distintas */
+.galeria-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+/* --- Formularios --- */
+/* APRENDIENDO: margin: 40px auto centra el contenedor (el auto a los lados hace la magia). max-width evita que el formulario se estire demasiado en pantallas grandes */
+.form-contenedor {
+  max-width: 550px;
+  margin: 40px auto;
+  padding: 0 15px;
+}
+
+.form-contenedor .card {
+  padding: 10px 25px 25px 25px;
+}
+
+/* --- Botones --- */
+/* APRENDIENDO: .btn-next-call es mi botón con el color de la marca. Los !important están porque Materialize tiene sus propios colores por defecto para .btn y hay que ganarle la especificidad */
+.btn-next-call {
+  background-color: var(--color-primario) !important;
+}
+
+/* APRENDIENDO: :hover aplica cuando el mouse está encima. Uso el color secundario para dar un efecto de "brillo" */
+.btn-next-call:hover {
+  background-color: var(--color-secundario) !important;
+}
+
+/* APRENDIENDO: .contenedor-botones centra un grupo de botones o un formulario pequeño (lo usa la página de login) */
+.contenedor-botones {
+  max-width: 450px;
+  margin: 40px auto;
+  padding: 0 15px;
+  text-align: center;
+}
+
+/* --- Footer --- */
+/* APRENDIENDO: selector con clase de elemento (footer.page-footer) gana especificidad sobre el footer por defecto de Materialize. Así pongo el fondo oscuro de la marca */
+footer.page-footer {
+  background-color: var(--color-oscuro) !important;
+}
+
+footer.page-footer a {
+  color: var(--color-secundario);
+}

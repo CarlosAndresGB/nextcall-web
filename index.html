@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NextCall - Inicio</title>
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  
+  <nav class="orange darken-3" role="navigation">
+    <div class="nav-wrapper container">
+      <a href="index.html" class="brand-logo logo-texto">
+        <i class="material-icons left">headset_mic</i>NextCall
+      </a>
+      <a href="#" data-target="menu-movil" class="sidenav-trigger"><i class="material-icons">men�</i></a>
+      <ul class="right hide-on-med-and-down">
+        <li class="active"><a href="index.html"><i class="material-icons left">Home</i>Inicio</a></li>
+        <li><a href="registro.html"><i class="material-icons left">person_add</i>Registro</a></li>
+        <li><a href="informacion.html"><i class="material-icons left">dashboard</i>Informaci�n</a></li>
+        <li><a href="login.html"><i class="material-icons left">login</i>Ingresar</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  
+  <ul id="menu-movil" class="sidenav">
+    <li><a href="index.html"><i class="material-icons">Home</i>Inicio</a></li>
+    <li><div class="divider"></div></li>
+    <li><a href="registro.html"><i class="material-icons">person_add</i>Registro</a></li>
+    <li><a href="informacion.html"><i class="material-icons">dashboard</i>Informaci�n</a></li>
+    <li><a href="login.html"><i class="material-icons">login</i>Ingresar</a></li>
+  </ul>
+
+  <main>
+    <section class="banner-next-call">
+      <div class="container">
+        <h1>Gestor de llamadas</h1>
+        <p>Control total de tu operaci�n con NextCall en un solo lugar</p> 
+      </div>
+    </section>
+
+    <div class="container" style="margin-top: 50px;">
+      <div class="row">
+        <div class="col s12 center-align">
+          <h3 class="titulos-seccion">�Qu� ofrece NextCall?</h3>
+          <p class="grey-text">Herramientas para optimizar y controlar la gesti�n de tu equipo</p>
+          <br>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col s12 m4">
+          <div class="card hoverable">
+            <div class="card-content center-align">
+              <i class="material-icons large orange-text text-darken-3">phone_in_talk</i>
+              <span class="card-title">Conteo de llamadas</span>
+              <p>Registro autom�tico de llamadas exitosas, no contactados, ilocalizados, entrantes y salientes.</p>
+            </div>
+          </div> 
+        </div>
+        <div class="col s12 m4">
+          <div class="card hoverable">
+            <div class="card-content center-align">
+              <i class="material-icons large orange-text text-darken-3">timer</i>
+              <span class="card-title">Control de jornada</span>
+              <p>Monitoreo de ingreso/conexi�n, descansos, hora de almuerzo y actividades corporativas.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col s12 m4">
+          <div class="card hoverable">
+            <div class="card-content center-align">
+              <i class="material-icons large orange-text text-darken-3">storage</i>
+              <span class="card-title">Base de datos</span>
+              <p>Informaci�n cargada previamente asignada a cada usuario �nico de forma segura.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+ 
+  <footer class="page-footer">
+    <div class="container">
+      <div class="row">
+        <div class="col s12 m3">
+          <h5 class="white-text">Contacto</h5>
+          <ul>
+            <li><i class="material-icons tiny">email</i> soporte@nextcall.com</li>
+            <li><i class="material-icons tiny">phone</i> +57 300 000 0000</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-copyright orange darken-4">
+  <div class="container">
+    © 2026 NextCall — Desarrollado por <strong>Carlos Andrés Gaitán Benítez</strong> | Aprendiz SENA (ADSO)
+  </div>
+</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var elems = document.querySelectorAll('.sidenav');
+      M.Sidenav.init(elems);
+    });
+  </script>
+</body>
+</html>
